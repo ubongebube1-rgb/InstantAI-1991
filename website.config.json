@@ -1,14 +1,14 @@
 {
   "site": {
-    "name": "Minimal Starter",
-    "tagline": "Your Creative Canvas",
-    "description": "A clean, minimal starter template providing the perfect foundation for your next project. Built with modern tools and ready for your creativity.",
+    "name": "CloudAI Connect",
+    "tagline": "Instant AI Customer Service for Small Businesses",
+    "description": "Enterprise-grade AI customer service system with zero wait times, dynamic sub-AI creation, and 80% auto-resolution. Secure, scalable, and cost-effective for small businesses.",
     "ogImage": "/og-image.png",
-    "twitterHandle": "",
+    "twitterHandle": "@cloudaiconnect",
     "contact": {
-      "email": "contact@example.com",
-      "company": "Your Company",
-      "address": ""
+      "email": "contact@cloudaiconnect.com",
+      "company": "CloudAI Connect",
+      "address": "San Francisco, CA"
     },
     "legal": {
       "privacyPolicy": "/privacy",
